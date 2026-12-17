@@ -1,0 +1,409 @@
+[
+  {
+    "trigger": {
+      "url-filter": ".*",
+      "resource-type": [
+        "popup"
+      ],
+      "load-type": [
+        "third-party"
+      ]
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?popads\\.net[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?popcash\\.net[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?propellerads\\.com[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?adsterra\\.com[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?exoclick\\.com[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?juicyads\\.com[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?hilltopads\\.net[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?clickadu\\.com[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?popmyads\\.com[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?adcash\\.com[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?onclickads\\.net[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?trafficjunky\\.net[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?mobon\\.net[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?mediacategory\\.com[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?realclick\\.co\\.kr[:/]"
+    },
+    "action": {
+      "type": "block"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": ".*"
+    },
+    "action": {
+      "type": "css-display-none",
+      "selector": "ins.adsbygoogle, .adsbygoogle, div[id^='div-gpt-ad'], iframe[id^='google_ads_iframe'], iframe[src*='doubleclick.net'], iframe[src*='googlesyndication.com'], iframe[src*='mobon.net'], iframe[src*='mediacategory.com'], iframe[src*='realclick.co.kr'], iframe[src*='adop.cc'], div[id^='dablewidget'], div[data-widget_id^='dable'], a[href*='//ad.doubleclick.net'], div[class^='taboola'], div[id^='taboola-'], div.OUTBRAIN, div[id^='outbrain_widget']"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?accounts\\.google\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?appleid\\.apple\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?idmsa\\.apple\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?kauth\\.kakao\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?accounts\\.kakao\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?nid\\.naver\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?facebook\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?paypal\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?inicis\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?kcp\\.co\\.kr[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?tosspayments\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?toss\\.im[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?nicepay\\.co\\.kr[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?kakaopay\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?payco\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?danalpay\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?kgmobilians\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?kginicis\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?pay\\.naver\\.com[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?settle\\.co\\.kr[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?ksnet\\.co\\.kr[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?smilepay\\.co\\.kr[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?vpay\\.co\\.kr[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  },
+  {
+    "trigger": {
+      "url-filter": "^https?://([a-z0-9.-]+\\.)?ispmobile\\.co\\.kr[:/]",
+      "resource-type": [
+        "popup"
+      ]
+    },
+    "action": {
+      "type": "ignore-previous-rules"
+    }
+  }
+]
